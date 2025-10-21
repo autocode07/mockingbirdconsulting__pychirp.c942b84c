@@ -31,18 +31,10 @@ class Devices:
     Returns:
         Device: A chirpstack device object
     """
-    def __init__(self,
-                 name=None,
-                 description=None,
-                 appid=None,
-                 profile_id=None,
-                 referenceAltitude=0,
-                 skipFCntCheck=False,
-                 deveui=None,
-                 appkey=None,
-                 nwkkey=None,
-                 chirpstack_connection=None
-                 ):
+    def __init__(self, name=None, description=None, appid=None, profile_id=None,
+        referenceAltitude=0, skipFCntCheck=False, deveui=None, appkey=None,
+        nwkkey=None, chirpstack_connection=None):
+        """TODO: Implement this function"""
         self.name = name
         self.description = description
         self.appid = appid
@@ -50,10 +42,9 @@ class Devices:
         self.referenceAltitude = referenceAltitude
         self.skipFCntCheck = skipFCntCheck
         self.deveui = deveui
-        self.appKey = '00000000000000000000000000000000'
-        self.nwkKey = nwkkey
-        self.cscx = chirpstack_connection
-        self.validate()
+        self.appkey = appkey
+        self.nwkkey = nwkkey
+        self.chirpstack_connection = chirpstack_connection
 
     def validate(self):
         """
